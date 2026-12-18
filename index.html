@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verklarende Statistiek (TW2_VS)</title>
+<style>
+  :root { --tekst: #1f2328; --zacht: #59616b; --rand: #d0d4d9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--tekst); background: #f6f7f8; line-height: 1.5; }
+  main { max-width: 760px; margin: 0 auto; padding: 36px 18px 60px; }
+  h1 { font-size: 1.6rem; margin: 0 0 12px; }
+  h2 { font-size: 1.1rem; margin: 34px 0 8px; }
+  .intro { color: var(--zacht); margin: 0 0 14px; }
+  a { color: var(--tekst); }
+  ul.kaarten { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.kaarten li { background: #fff; border: 1px solid var(--rand); border-radius: 6px; }
+  ul.kaarten li:hover, ul.kaarten li:focus-within { border-color: var(--tekst); }
+  ul.kaarten a.hoofd { display: block; padding: 14px 18px 4px; text-decoration: none; color: inherit; }
+  ul.kaarten li > a.hoofd:last-child { padding-bottom: 14px; }
+  .titel { font-weight: 600; }
+  .sub { display: block; color: var(--zacht); font-size: .95rem; }
+  .extra { display: block; padding: 0 18px 12px; font-size: .85rem; }
+  .extra a { color: var(--zacht); }
+  ul.tips { padding-left: 20px; margin: 0; }
+  ul.tips li { margin-bottom: 4px; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--zacht); border-top: 1px solid var(--rand); padding-top: 12px; }
+  @media (max-width: 480px) { main { padding: 22px 12px 40px; } h1 { font-size: 1.3rem; } ul.kaarten a.hoofd { padding: 12px 14px 4px; } .extra { padding: 0 14px 10px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Verklarende Statistiek (TW2_VS)</h1>
+  <p class="intro">Schatten, betrouwbaarheidsintervallen en toetsen van hypothesen. Alle voorbeelden komen uit het ziekenhuis
+     en bij elke week staat R-code. Je kunt dit materiaal ook zelfstandig doorwerken.</p>
+
+  <h2>Lesdocument, formuleblad en tabellen</h2>
+  <ul class="kaarten">
+    <li><a class="hoofd" href="TW2_VS_Lessen_261218.pdf"><span class="titel">Lesdocument (PDF)</span>
+        <span class="sub">Theorie, voorbeelden en opdrachten van week 1 tot en met 7</span></a></li>
+    <li><a class="hoofd" href="TW2_VS_Formuleblad_261006.pdf"><span class="titel">Formuleblad (PDF)</span>
+        <span class="sub">Alle formules op twee pagina's</span></a></li>
+    <li><a class="hoofd" href="TW2_VS_Tabellenblad_261209.pdf"><span class="titel">Tabellen (PDF)</span>
+        <span class="sub">Normale, binomiale, Poisson-, t-, χ²- en F-tabellen</span></a></li>
+  </ul>
+
+  <h2>Werkbladen per week</h2>
+  <p class="intro">Elk werkblad is één A4 (voor- en achterkant). Maak het eerst zelf en kijk daarna de uitwerking na. Bij elk werkblad horen dia's waarmee het in de les besproken wordt.</p>
+  <ul class="kaarten">
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week1_Schatten_261217.pdf"><span class="titel">Week 1: schatten en betrouwbaarheidsintervallen</span>
+        <span class="sub">Zuivere en efficiënte schatters (bloeddruk op de SEH), interval voor μ bij bekende σ</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week1_Schatten_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week1_Schatten_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week2_ML_Steekproefomvang_261217.pdf"><span class="titel">Week 2: maximum likelihood en steekproefomvang</span>
+        <span class="sub">ML-schatter bij de meetkundige verdeling, steekproefomvang bij een interval voor μ</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week2_ML_Steekproefomvang_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week2_ML_Steekproefomvang_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week3_BI_Fractie_Poisson_261217.pdf"><span class="titel">Week 3: intervallen voor fracties en de Poissonverdeling</span>
+        <span class="sub">Wilson- en Wald-interval, Poisson-interval, steekproefomvang bij fracties</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week3_BI_Fractie_Poisson_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week3_BI_Fractie_Poisson_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week4_tBI_Binomiaal_261217.pdf"><span class="titel">Week 4: de t-verdeling en toetsen van hypothesen</span>
+        <span class="sub">Interval voor μ met de t-verdeling, binomiale toets bij grote n</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week4_tBI_Binomiaal_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week4_tBI_Binomiaal_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week5_Discrete_Toetsen_261217.pdf"><span class="titel">Week 5: toetsen met discrete verdelingen</span>
+        <span class="sub">Exacte binomiale toets bij kleine n, toets met de Poissonverdeling</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week5_Discrete_Toetsen_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week5_Discrete_Toetsen_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week6_pWaarde_tToets_261217.pdf"><span class="titel">Week 6: overschrijdingskans en de t-toets</span>
+        <span class="sub">Eenzijdige t-toets met p-waarde, tweezijdige t-toets en het verband met het interval</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week6_pWaarde_tToets_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week6_pWaarde_tToets_261217.pdf">dia's bij de bespreking</a></span></li>
+    <li><a class="hoofd" href="werkbladen/TW2_VS_Werkblad_Week7_Onderscheidend_Vermogen_261217.pdf"><span class="titel">Week 7: onderscheidend vermogen en steekproefomvang</span>
+        <span class="sub">Fout van de tweede soort bij de binomiale verdeling, steekproefomvang bij een toets voor μ</span></a>
+        <span class="extra"><a href="werkbladen/TW2_VS_Werkblad_Week7_Onderscheidend_Vermogen_261217_uitwerking.pdf">uitwerking</a> &middot; <a href="presentaties/TW2_VS_Werkblad_Dias_Week7_Onderscheidend_Vermogen_261217.pdf">dia's bij de bespreking</a></span></li>
+  </ul>
+
+  <h2>Tips</h2>
+  <ul class="tips">
+    <li>Lees per week het hoofdstuk in het lesdocument, maak de opdrachten en doe daarna het werkblad.</li>
+    <li>Houd het formuleblad en de tabellen erbij, zoals bij een toets.</li>
+    <li>De PDF's openen ook op je telefoon; download ze om ze offline te lezen.</li>
+    <li>Vervolg: <a href="https://nicobooij.github.io/TW2_StatistischToetsen/">Statistische Toetsen (TW2_ST)</a>, met gesproken uitleg bij de dia's.</li>
+  </ul>
+
+  <footer>Lesmateriaal van Nico Booij, vrij te gebruiken onder <a href="https://creativecommons.org/licenses/by/4.0/deed.nl">CC BY 4.0</a>.</footer>
+</main>
+</body>
+</html>
